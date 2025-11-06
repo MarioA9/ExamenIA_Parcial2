@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Skuynet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|d:\\skuynet\\assets\\scripts\\maquinasestado\\mascota\\playerclosecondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\mascota\\playerclosecondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|d:\\skuynet\\assets\\scripts\\behaviurtrees\\mascota\\petai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\behaviurtrees\\mascota\\petai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\mascota\\waittimeovercondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\mascota\\waittimeovercondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\mascota\\playertoofarcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\mascota\\playertoofarcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\mascota\\returnhomestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\mascota\\returnhomestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\mascota\\waitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\mascota\\waitstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\mascota\\followplayerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\mascota\\followplayerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\statemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\statemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\blackboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\blackboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\behaviurtrees\\strategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\behaviurtrees\\strategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|D:\\Skuynet\\assets\\scripts\\maquinasestado\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41BD671D-804B-12F3-E137-5E877C2382C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\maquinasestado\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerCloseCondition.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerCloseCondition.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerCloseCondition.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerCloseCondition.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerCloseCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:52:01.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PetAI.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\BehaviurTrees\\Mascota\\PetAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BehaviurTrees\\Mascota\\PetAI.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\BehaviurTrees\\Mascota\\PetAI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BehaviurTrees\\Mascota\\PetAI.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAADwv7oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:45:23.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WaitTimeOverCondition.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitTimeOverCondition.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitTimeOverCondition.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitTimeOverCondition.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitTimeOverCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:05:39.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerTooFarCondition.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerTooFarCondition.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerTooFarCondition.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerTooFarCondition.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Mascota\\PlayerTooFarCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:05:08.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReturnHomeState.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\ReturnHomeState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Mascota\\ReturnHomeState.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\ReturnHomeState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Mascota\\ReturnHomeState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:04:40.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WaitState.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitState.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Mascota\\WaitState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:04:11.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FollowPlayerState.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\FollowPlayerState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Mascota\\FollowPlayerState.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Mascota\\FollowPlayerState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Mascota\\FollowPlayerState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:01:42.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Condition.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Condition.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\Condition.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\Condition.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\Condition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:57:05.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Strategies.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\BehaviurTrees\\Strategies.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BehaviurTrees\\Strategies.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\BehaviurTrees\\Strategies.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BehaviurTrees\\Strategies.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwB8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:44:34.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "State.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\State.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\State.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\State.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:10:10.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Blackboard.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\Blackboard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Blackboard.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\Blackboard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Blackboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:31:18.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StateMachine.cs",
+              "DocumentMoniker": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\StateMachine.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MaquinasEstado\\StateMachine.cs",
+              "ToolTip": "D:\\Skuynet\\Assets\\Scripts\\MaquinasEstado\\StateMachine.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MaquinasEstado\\StateMachine.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwEsAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:09:21.474Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

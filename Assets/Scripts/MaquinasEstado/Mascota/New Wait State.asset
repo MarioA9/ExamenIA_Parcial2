@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34f9fc772d3550044958ae77c7856084, type: 3}
+  m_Name: New Wait State
+  m_EditorClassIdentifier: 
+  transitions:
+  - condition: {fileID: 11400000, guid: 8836c66854bc54840bf1fda721ec57d6, type: 2}
+    state: {fileID: 11400000, guid: 71270ce57085b3745a142d5c47d091c3, type: 2}
+  - condition: {fileID: 11400000, guid: 504f910024e233b4694dc41fd9da942a, type: 2}
+    state: {fileID: 11400000, guid: 3aef1f6d878f5624a9ad49117b8d49c8, type: 2}
+  waitTime: 3

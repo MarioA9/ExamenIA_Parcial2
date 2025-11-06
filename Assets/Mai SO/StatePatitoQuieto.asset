@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c067e7cfb1ee254c8f044acbaf7c09f, type: 3}
+  m_Name: StatePatitoQuieto
+  m_EditorClassIdentifier: 
+  transitions:
+  - condition: {fileID: 11400000, guid: 285ab9df31a48ca44920247f3834be0f, type: 2}
+    state: {fileID: 11400000, guid: 9429d348ba0dce74f8edbef21f2f9cb3, type: 2}
+  speed: 0
